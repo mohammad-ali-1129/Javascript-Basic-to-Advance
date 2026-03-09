@@ -6,10 +6,43 @@
 
 
 
-let divs = document.querySelectorAll(".box")
+// let divs = document.querySelectorAll(".box")
 
-let idx = 1;
-for(div of divs){
-    div.innerText = `new value is : ${idx}`;
-    idx++;
-}
+// let idx = 1;
+// for(div of divs){
+//     div.innerText = `new value is : ${idx}`;
+//     idx++;
+// }
+
+
+
+
+// let div = document.querySelector("div")
+// console.log(div)
+
+// let id = div.getAttribute("id")
+// console.log(id)
+
+
+
+// let name = div.getAttribute("name")
+// console.log(name)
+
+
+
+// let para = document.querySelector("p")
+// console.log(para.setAttribute("class","newClass"))
+
+
+
+
+
+// let div = document.querySelector("div");
+// div.style.backgroundColor = "green";
+
+
+
+
+
+
+
