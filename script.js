@@ -46,3 +46,63 @@
 
 
 
+// let newBtn = document.createElement("button")
+// newBtn.innerText = "Click Me!"
+// console.log(newBtn)
+
+
+
+// let div = document.querySelector("div")
+// div.prepend(newBtn)
+
+
+
+
+
+// let newButton = document.createElement("button")
+// newButton.innerText = "Click ME!"
+// newButton.style.color = "white"
+// newButton.style.backgroundColor = "red"
+
+// document.querySelector("body").append(newButton)
+
+
+
+
+
+
+
+
+
+// let para = document.querySelector("p")
+// para.classList.add("newClass")
+
+
+
+
+
+
+
+
+let modeBtn = document.querySelector("#mode");
+let currMode = "light";
+modeBtn.addEventListener("click",() => {
+    if(currMode == "light"){
+        currMode = "dark"
+        document.querySelector("body").style.backgroundColor = "black"
+    }
+    else{
+        currMode = "light"
+        document.querySelector("body").style.backgroundColor = "white"
+
+    }
+    console.log(currMode)
+})
+
+
+
+
+
+
+
+

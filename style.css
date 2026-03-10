@@ -1,6 +1,16 @@
-#box{
-    height: 100px;
+/* #box{
+    height: 250px;
     width: 100px;
     background-color: dodgerblue;
     border: 1px solid black;
+} */
+
+
+
+.content{
+    background-color: dodgerblue;
+}
+
+.newClass{
+    color: brown;
 }
